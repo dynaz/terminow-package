@@ -22,7 +22,7 @@
 
 # Packages built for the package repository only, to be installed with `pkg install`. proot-distro
 # runs Linux distributions like Ubuntu; it depends on python, which is too large for the bootstrap.
-: "${TERMINOW_REPO_PACKAGES:=proot,proot-distro,nodejs,npm}"
+: "${TERMINOW_REPO_PACKAGES:=proot,proot-distro,nodejs,npm,gh}"
 
 : "${TERMINOW_ARCHITECTURES:=aarch64}"
 
